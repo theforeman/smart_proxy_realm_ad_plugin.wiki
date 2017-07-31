@@ -1,4 +1,1 @@
-1. Create an Active Directory user for smart-proxy.
-2. Create an kerberos keytab file.
-3. Test the keytab file using kinit.
-
+1. Create a user in Active Directory smart-proxy.
